@@ -1,52 +1,52 @@
 [
   {
-    "title": "Zapier · 应用自动化连接",
-    "url": "https://zapier.com",
-    "tag": "智能体"
-  },
-  {
-    "title": "HeyGen · 数字人口播",
-    "url": "https://www.heygen.com",
-    "tag": "视频"
-  },
-  {
-    "title": "文心快码 · 百度编程助手",
-    "url": "https://comate.baidu.com",
-    "tag": "编程"
-  },
-  {
-    "title": "Open WebUI · 本地Chat界面",
-    "url": "https://openwebui.com",
+    "title": "Ollama · 本地一键跑大模型",
+    "url": "https://ollama.com",
     "tag": "开源本地"
   },
   {
-    "title": "ElevenLabs · 高真实感语音克隆",
-    "url": "https://elevenlabs.io",
-    "tag": "语音"
-  },
-  {
-    "title": "DeepSeek · 深度求索 免费推理",
-    "url": "https://chat.deepseek.com",
-    "tag": "对话"
-  },
-  {
-    "title": "讯飞星火 · 科大讯飞助手",
-    "url": "https://xinghuo.xfyun.cn",
-    "tag": "对话"
-  },
-  {
-    "title": "D-ID · 照片说话视频",
-    "url": "https://www.d-id.com",
+    "title": "剪映国内版 · 国内短视频剪辑",
+    "url": "https://www.capcut.cn",
     "tag": "视频"
   },
   {
-    "title": "讯飞配音 · 中文配音",
-    "url": "https://peiyin.xunfei.cn",
-    "tag": "语音"
+    "title": "沉浸式翻译 · 网页双语对照",
+    "url": "https://immersivetranslate.com",
+    "tag": "翻译"
   },
   {
-    "title": "Vidu · 生数视频生成",
-    "url": "https://www.vidu.com",
+    "title": "Hugging Face · 开源模型社区",
+    "url": "https://huggingface.co",
+    "tag": "开源本地"
+  },
+  {
+    "title": "LM Studio · 本地模型桌面端",
+    "url": "https://lmstudio.ai",
+    "tag": "开源本地"
+  },
+  {
+    "title": "HuggingChat · 开源模型在线聊",
+    "url": "https://huggingface.co/chat",
+    "tag": "对话"
+  },
+  {
+    "title": "SeaArt · 海艺免费绘画",
+    "url": "https://www.seaart.ai",
+    "tag": "绘画"
+  },
+  {
+    "title": "Luma · Dream Machine",
+    "url": "https://lumalabs.ai",
     "tag": "视频"
+  },
+  {
+    "title": "Perplexity · 带引用的AI搜索",
+    "url": "https://www.perplexity.ai",
+    "tag": "搜索"
+  },
+  {
+    "title": "QuillBot · 英文改写",
+    "url": "https://quillbot.com",
+    "tag": "写作"
   }
 ]
