@@ -1,18 +1,43 @@
 [
   {
-    "title": "钉钉 · 钉钉智能办公",
-    "url": "https://www.dingtalk.com",
+    "title": "Meshy · 文生3D模型",
+    "url": "https://www.meshy.ai",
+    "tag": "3D"
+  },
+  {
+    "title": "即梦 · 字节文生图/视频",
+    "url": "https://jimeng.jianying.com",
+    "tag": "绘画"
+  },
+  {
+    "title": "PixAI · 二次元绘画",
+    "url": "https://pixai.art",
+    "tag": "绘画"
+  },
+  {
+    "title": "飞书 · 飞书办公协作",
+    "url": "https://www.feishu.cn",
     "tag": "办公"
   },
   {
-    "title": "扣子 Coze · 字节智能体搭建",
-    "url": "https://www.coze.cn",
-    "tag": "智能体"
+    "title": "智谱清言 · GLM 中文对话",
+    "url": "https://chatglm.cn",
+    "tag": "对话"
   },
   {
-    "title": "Perplexity · 带引用的AI搜索",
-    "url": "https://www.perplexity.ai",
-    "tag": "搜索"
+    "title": "Claude · Anthropic 长文与推理",
+    "url": "https://claude.ai",
+    "tag": "对话"
+  },
+  {
+    "title": "Gamma · 一键生成PPT",
+    "url": "https://gamma.app",
+    "tag": "办公"
+  },
+  {
+    "title": "Suno · 文本生成歌曲",
+    "url": "https://suno.com",
+    "tag": "音乐"
   },
   {
     "title": "剪映国内版 · 国内短视频剪辑",
@@ -20,33 +45,8 @@
     "tag": "视频"
   },
   {
-    "title": "HuggingChat · 开源模型在线聊",
-    "url": "https://huggingface.co/chat",
-    "tag": "对话"
-  },
-  {
-    "title": "秘塔AI · 无广告中文AI搜索",
-    "url": "https://metaso.cn",
-    "tag": "搜索"
-  },
-  {
-    "title": "Google翻译 · 免费多语翻译",
-    "url": "https://translate.google.com",
-    "tag": "翻译"
-  },
-  {
-    "title": "Looka · AI做Logo",
-    "url": "https://looka.com",
-    "tag": "设计"
-  },
-  {
-    "title": "Zapier · 应用自动化连接",
-    "url": "https://zapier.com",
-    "tag": "智能体"
-  },
-  {
-    "title": "即梦视频 · 字节视频生成",
-    "url": "https://jimeng.jianying.com",
-    "tag": "视频"
+    "title": "Trae · 字节免费AI IDE",
+    "url": "https://www.trae.ai",
+    "tag": "编程"
   }
 ]
