@@ -1,23 +1,13 @@
 [
   {
-    "title": "CapCut 剪映 · 免费AI剪辑字幕",
-    "url": "https://www.capcut.com",
-    "tag": "视频"
-  },
-  {
-    "title": "Windsurf · Codeium AI IDE",
-    "url": "https://windsurf.com",
-    "tag": "编程"
-  },
-  {
     "title": "沉浸式翻译 · 网页双语对照",
     "url": "https://immersivetranslate.com",
     "tag": "翻译"
   },
   {
-    "title": "ChatGPT · OpenAI 综合对话写作",
-    "url": "https://chatgpt.com",
-    "tag": "对话"
+    "title": "Phind · 程序员AI搜索",
+    "url": "https://www.phind.com",
+    "tag": "搜索"
   },
   {
     "title": "创客贴 · 海报模板设计",
@@ -25,9 +15,29 @@
     "tag": "设计"
   },
   {
-    "title": "Gamma · 一键生成PPT",
-    "url": "https://gamma.app",
-    "tag": "办公"
+    "title": "Dify · 开源LLM应用平台",
+    "url": "https://dify.ai",
+    "tag": "智能体"
+  },
+  {
+    "title": "Recraft · 矢量与品牌图",
+    "url": "https://www.recraft.ai",
+    "tag": "绘画"
+  },
+  {
+    "title": "Trae · 字节免费AI IDE",
+    "url": "https://www.trae.ai",
+    "tag": "编程"
+  },
+  {
+    "title": "D-ID · 照片说话视频",
+    "url": "https://www.d-id.com",
+    "tag": "视频"
+  },
+  {
+    "title": "智谱清言 · GLM 中文对话",
+    "url": "https://chatglm.cn",
+    "tag": "对话"
   },
   {
     "title": "Canva · 在线设计含AI",
@@ -35,18 +45,8 @@
     "tag": "设计"
   },
   {
-    "title": "Playground · 免费画布生图",
-    "url": "https://playground.com",
-    "tag": "绘画"
-  },
-  {
-    "title": "讯飞配音 · 中文配音",
-    "url": "https://peiyin.xunfei.cn",
-    "tag": "语音"
-  },
-  {
-    "title": "吐司AI · 在线SD绘画社区",
-    "url": "https://tusi.cn",
-    "tag": "绘画"
+    "title": "Meshy · 文生3D模型",
+    "url": "https://www.meshy.ai",
+    "tag": "3D"
   }
 ]
