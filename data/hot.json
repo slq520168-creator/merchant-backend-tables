@@ -1,43 +1,28 @@
 [
   {
-    "title": "沉浸式翻译 · 网页双语对照",
-    "url": "https://immersivetranslate.com",
-    "tag": "翻译"
+    "title": "讯飞星火 · 科大讯飞助手",
+    "url": "https://xinghuo.xfyun.cn",
+    "tag": "对话"
   },
   {
-    "title": "Phind · 程序员AI搜索",
-    "url": "https://www.phind.com",
-    "tag": "搜索"
+    "title": "Grok · xAI 实时联网",
+    "url": "https://grok.com",
+    "tag": "对话"
   },
   {
-    "title": "创客贴 · 海报模板设计",
-    "url": "https://www.chuangkit.com",
-    "tag": "设计"
-  },
-  {
-    "title": "Dify · 开源LLM应用平台",
-    "url": "https://dify.ai",
-    "tag": "智能体"
-  },
-  {
-    "title": "Recraft · 矢量与品牌图",
-    "url": "https://www.recraft.ai",
-    "tag": "绘画"
-  },
-  {
-    "title": "Trae · 字节免费AI IDE",
-    "url": "https://www.trae.ai",
-    "tag": "编程"
-  },
-  {
-    "title": "D-ID · 照片说话视频",
-    "url": "https://www.d-id.com",
+    "title": "Vidu · 生数视频生成",
+    "url": "https://www.vidu.com",
     "tag": "视频"
   },
   {
-    "title": "智谱清言 · GLM 中文对话",
-    "url": "https://chatglm.cn",
-    "tag": "对话"
+    "title": "剪映国内版 · 国内短视频剪辑",
+    "url": "https://www.capcut.cn",
+    "tag": "视频"
+  },
+  {
+    "title": "Felo · 多语言AI搜索",
+    "url": "https://felo.ai",
+    "tag": "搜索"
   },
   {
     "title": "Canva · 在线设计含AI",
@@ -45,8 +30,23 @@
     "tag": "设计"
   },
   {
-    "title": "Meshy · 文生3D模型",
-    "url": "https://www.meshy.ai",
-    "tag": "3D"
+    "title": "Playground · 免费画布生图",
+    "url": "https://playground.com",
+    "tag": "绘画"
+  },
+  {
+    "title": "腾讯元宝 · 腾讯混元助手",
+    "url": "https://yuanbao.tencent.com",
+    "tag": "对话"
+  },
+  {
+    "title": "Consensus · 论文结论搜索",
+    "url": "https://consensus.app",
+    "tag": "搜索"
+  },
+  {
+    "title": "FastGPT · 知识库问答搭建",
+    "url": "https://fastgpt.in",
+    "tag": "智能体"
   }
 ]
