@@ -1,52 +1,52 @@
 [
   {
-    "title": "讯飞星火 · 科大讯飞助手",
-    "url": "https://xinghuo.xfyun.cn",
-    "tag": "对话"
-  },
-  {
-    "title": "Grok · xAI 实时联网",
-    "url": "https://grok.com",
-    "tag": "对话"
-  },
-  {
-    "title": "Vidu · 生数视频生成",
-    "url": "https://www.vidu.com",
+    "title": "可灵 · 快手视频生成",
+    "url": "https://klingai.com",
     "tag": "视频"
   },
   {
-    "title": "剪映国内版 · 国内短视频剪辑",
-    "url": "https://www.capcut.cn",
-    "tag": "视频"
+    "title": "沉浸式翻译 · 网页双语对照",
+    "url": "https://immersivetranslate.com",
+    "tag": "翻译"
   },
   {
-    "title": "Felo · 多语言AI搜索",
-    "url": "https://felo.ai",
-    "tag": "搜索"
+    "title": "Notion AI · 笔记知识库",
+    "url": "https://www.notion.so/product/ai",
+    "tag": "办公"
   },
   {
-    "title": "Canva · 在线设计含AI",
-    "url": "https://www.canva.com",
-    "tag": "设计"
-  },
-  {
-    "title": "Playground · 免费画布生图",
-    "url": "https://playground.com",
+    "title": "Krea · 实时绘图增强",
+    "url": "https://www.krea.ai",
     "tag": "绘画"
   },
   {
-    "title": "腾讯元宝 · 腾讯混元助手",
-    "url": "https://yuanbao.tencent.com",
-    "tag": "对话"
+    "title": "ElevenLabs · 高真实感语音克隆",
+    "url": "https://elevenlabs.io",
+    "tag": "语音"
   },
   {
-    "title": "Consensus · 论文结论搜索",
-    "url": "https://consensus.app",
-    "tag": "搜索"
+    "title": "ChatDOC · 文档问答",
+    "url": "https://chatdoc.com",
+    "tag": "办公"
   },
   {
-    "title": "FastGPT · 知识库问答搭建",
-    "url": "https://fastgpt.in",
-    "tag": "智能体"
+    "title": "Gamma · 一键生成PPT",
+    "url": "https://gamma.app",
+    "tag": "办公"
+  },
+  {
+    "title": "CapCut 剪映 · 免费AI剪辑字幕",
+    "url": "https://www.capcut.com",
+    "tag": "视频"
+  },
+  {
+    "title": "飞书 · 飞书办公协作",
+    "url": "https://www.feishu.cn",
+    "tag": "办公"
+  },
+  {
+    "title": "ComfyUI · 节点式绘图工作流",
+    "url": "https://github.com/comfyanonymous/ComfyUI",
+    "tag": "开源本地"
   }
 ]
