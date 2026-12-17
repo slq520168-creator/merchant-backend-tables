@@ -5,48 +5,48 @@
     "tag": "视频"
   },
   {
-    "title": "Meta AI · Meta 免费助手",
-    "url": "https://www.meta.ai",
-    "tag": "对话"
-  },
-  {
-    "title": "Poe · 多模型聚合对话",
-    "url": "https://poe.com",
-    "tag": "对话"
-  },
-  {
-    "title": "Luma · Dream Machine",
-    "url": "https://lumalabs.ai",
+    "title": "腾讯智影 · 腾讯数字人视频",
+    "url": "https://zenvideo.qq.com",
     "tag": "视频"
   },
   {
-    "title": "WPS AI · 文档表格PPT助手",
-    "url": "https://ai.wps.cn",
-    "tag": "办公"
+    "title": "Looka · AI做Logo",
+    "url": "https://looka.com",
+    "tag": "设计"
   },
   {
-    "title": "Recraft · 矢量与品牌图",
-    "url": "https://www.recraft.ai",
-    "tag": "绘画"
+    "title": "GitHub Copilot · IDE 代码补全",
+    "url": "https://github.com/features/copilot",
+    "tag": "编程"
   },
   {
-    "title": "吐司AI · 在线SD绘画社区",
-    "url": "https://tusi.cn",
-    "tag": "绘画"
+    "title": "LM Studio · 本地模型桌面端",
+    "url": "https://lmstudio.ai",
+    "tag": "开源本地"
   },
   {
-    "title": "DeepL · 高质量翻译",
-    "url": "https://www.deepl.com",
-    "tag": "翻译"
-  },
-  {
-    "title": "n8n · 开源工作流自动化",
-    "url": "https://n8n.io",
+    "title": "GPTs · ChatGPT 自定义GPT",
+    "url": "https://chatgpt.com/gpts",
     "tag": "智能体"
   },
   {
-    "title": "Elicit · 文献研究助手",
-    "url": "https://elicit.com",
-    "tag": "搜索"
+    "title": "Playground · 免费画布生图",
+    "url": "https://playground.com",
+    "tag": "绘画"
+  },
+  {
+    "title": "Cline · 开源VSCode智能体",
+    "url": "https://github.com/cline/cline",
+    "tag": "编程"
+  },
+  {
+    "title": "秘塔写作猫 · 中文写作辅助",
+    "url": "https://xiezuocat.com",
+    "tag": "写作"
+  },
+  {
+    "title": "ChatDOC · 文档问答",
+    "url": "https://chatdoc.com",
+    "tag": "办公"
   }
 ]
