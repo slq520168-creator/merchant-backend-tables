@@ -1,52 +1,52 @@
 [
   {
-    "title": "剪映国内版 · 国内短视频剪辑",
-    "url": "https://www.capcut.cn",
-    "tag": "视频"
+    "title": "Jenni · 论文写作助手",
+    "url": "https://jenni.ai",
+    "tag": "写作"
   },
   {
-    "title": "Notion AI · 笔记知识库",
-    "url": "https://www.notion.so/product/ai",
-    "tag": "办公"
-  },
-  {
-    "title": "Google翻译 · 免费多语翻译",
-    "url": "https://translate.google.com",
-    "tag": "翻译"
-  },
-  {
-    "title": "飞书妙记 · 会议纪要转写",
-    "url": "https://www.feishu.cn/product/minutes",
+    "title": "通义听悟 · 会议录音转写",
+    "url": "https://tingwu.aliyun.com",
     "tag": "语音"
   },
   {
-    "title": "D-ID · 照片说话视频",
-    "url": "https://www.d-id.com",
+    "title": "NotebookLM · 谷歌文档研究笔记本",
+    "url": "https://notebooklm.google.com",
+    "tag": "搜索"
+  },
+  {
+    "title": "Grok · xAI 实时联网",
+    "url": "https://grok.com",
+    "tag": "对话"
+  },
+  {
+    "title": "稿定设计 · 中文在线设计",
+    "url": "https://www.gaoding.com",
+    "tag": "设计"
+  },
+  {
+    "title": "Felo · 多语言AI搜索",
+    "url": "https://felo.ai",
+    "tag": "搜索"
+  },
+  {
+    "title": "CapCut 剪映 · 免费AI剪辑字幕",
+    "url": "https://www.capcut.com",
     "tag": "视频"
   },
   {
-    "title": "Hugging Face · 开源模型社区",
-    "url": "https://huggingface.co",
-    "tag": "开源本地"
+    "title": "Perplexity · 带引用的AI搜索",
+    "url": "https://www.perplexity.ai",
+    "tag": "搜索"
   },
   {
-    "title": "文心一格 · 百度国风绘画",
-    "url": "https://yige.baidu.com",
-    "tag": "绘画"
+    "title": "海螺视频 · MiniMax 视频",
+    "url": "https://hailuoai.com",
+    "tag": "视频"
   },
   {
-    "title": "飞书 · 飞书办公协作",
-    "url": "https://www.feishu.cn",
-    "tag": "办公"
-  },
-  {
-    "title": "FastGPT · 知识库问答搭建",
-    "url": "https://fastgpt.in",
-    "tag": "智能体"
-  },
-  {
-    "title": "Stable Diffusion · 开源可本地部署",
-    "url": "https://stability.ai",
-    "tag": "绘画"
+    "title": "Meta AI · Meta 免费助手",
+    "url": "https://www.meta.ai",
+    "tag": "对话"
   }
 ]
