@@ -1,52 +1,52 @@
 [
   {
-    "title": "Jenni · 论文写作助手",
-    "url": "https://jenni.ai",
-    "tag": "写作"
+    "title": "Cursor · AI 原生编辑器",
+    "url": "https://cursor.com",
+    "tag": "编程"
   },
   {
-    "title": "通义听悟 · 会议录音转写",
-    "url": "https://tingwu.aliyun.com",
+    "title": "You.com · AI 搜索引擎",
+    "url": "https://you.com",
+    "tag": "搜索"
+  },
+  {
+    "title": "天工音乐 · 昆仑万维音乐",
+    "url": "https://music.tiangong.cn",
+    "tag": "音乐"
+  },
+  {
+    "title": "扣子 Coze · 字节智能体搭建",
+    "url": "https://www.coze.cn",
+    "tag": "智能体"
+  },
+  {
+    "title": "讯飞配音 · 中文配音",
+    "url": "https://peiyin.xunfei.cn",
     "tag": "语音"
   },
   {
-    "title": "NotebookLM · 谷歌文档研究笔记本",
-    "url": "https://notebooklm.google.com",
-    "tag": "搜索"
+    "title": "Runway · 专业视频生成剪辑",
+    "url": "https://runwayml.com",
+    "tag": "视频"
   },
   {
-    "title": "Grok · xAI 实时联网",
-    "url": "https://grok.com",
-    "tag": "对话"
+    "title": "ComfyUI · 节点式绘图工作流",
+    "url": "https://github.com/comfyanonymous/ComfyUI",
+    "tag": "开源本地"
   },
   {
-    "title": "稿定设计 · 中文在线设计",
-    "url": "https://www.gaoding.com",
+    "title": "Hugging Face · 开源模型社区",
+    "url": "https://huggingface.co",
+    "tag": "开源本地"
+  },
+  {
+    "title": "Looka · AI做Logo",
+    "url": "https://looka.com",
     "tag": "设计"
   },
   {
-    "title": "Felo · 多语言AI搜索",
-    "url": "https://felo.ai",
-    "tag": "搜索"
-  },
-  {
-    "title": "CapCut 剪映 · 免费AI剪辑字幕",
-    "url": "https://www.capcut.com",
-    "tag": "视频"
-  },
-  {
-    "title": "Perplexity · 带引用的AI搜索",
-    "url": "https://www.perplexity.ai",
-    "tag": "搜索"
-  },
-  {
-    "title": "海螺视频 · MiniMax 视频",
-    "url": "https://hailuoai.com",
-    "tag": "视频"
-  },
-  {
-    "title": "Meta AI · Meta 免费助手",
-    "url": "https://www.meta.ai",
-    "tag": "对话"
+    "title": "Adobe Firefly · 商用安全生图",
+    "url": "https://firefly.adobe.com",
+    "tag": "绘画"
   }
 ]
