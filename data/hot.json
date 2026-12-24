@@ -1,52 +1,52 @@
 [
   {
-    "title": "通义听悟 · 会议录音转写",
-    "url": "https://tingwu.aliyun.com",
-    "tag": "语音"
-  },
-  {
-    "title": "剪映国内版 · 国内短视频剪辑",
-    "url": "https://www.capcut.cn",
-    "tag": "视频"
-  },
-  {
-    "title": "v0 · Vercel 生成前端",
-    "url": "https://v0.dev",
-    "tag": "编程"
-  },
-  {
-    "title": "Runway · 专业视频生成剪辑",
-    "url": "https://runwayml.com",
-    "tag": "视频"
-  },
-  {
-    "title": "Leonardo · 风格化生图",
-    "url": "https://leonardo.ai",
-    "tag": "绘画"
-  },
-  {
-    "title": "NotebookLM · 谷歌文档研究笔记本",
-    "url": "https://notebooklm.google.com",
-    "tag": "搜索"
-  },
-  {
-    "title": "ChatDOC · 文档问答",
-    "url": "https://chatdoc.com",
-    "tag": "办公"
-  },
-  {
     "title": "Stable Diffusion · 开源可本地部署",
     "url": "https://stability.ai",
     "tag": "绘画"
   },
   {
-    "title": "Vidu · 生数视频生成",
-    "url": "https://www.vidu.com",
+    "title": "Jenni · 论文写作助手",
+    "url": "https://jenni.ai",
+    "tag": "写作"
+  },
+  {
+    "title": "Kimi · 月之暗面 超长上下文",
+    "url": "https://kimi.moonshot.cn",
+    "tag": "对话"
+  },
+  {
+    "title": "Phind · 程序员AI搜索",
+    "url": "https://www.phind.com",
+    "tag": "搜索"
+  },
+  {
+    "title": "通义万相 · 阿里文生图",
+    "url": "https://wanxiang.aliyun.com",
+    "tag": "绘画"
+  },
+  {
+    "title": "腾讯智影 · 腾讯数字人视频",
+    "url": "https://zenvideo.qq.com",
     "tag": "视频"
   },
   {
-    "title": "海螺视频 · MiniMax 视频",
-    "url": "https://hailuoai.com",
-    "tag": "视频"
+    "title": "Notion AI · 笔记知识库",
+    "url": "https://www.notion.so/product/ai",
+    "tag": "办公"
+  },
+  {
+    "title": "Meshy · 文生3D模型",
+    "url": "https://www.meshy.ai",
+    "tag": "3D"
+  },
+  {
+    "title": "Cursor · AI 原生编辑器",
+    "url": "https://cursor.com",
+    "tag": "编程"
+  },
+  {
+    "title": "网易见外 · 字幕视频翻译",
+    "url": "https://jianwai.youdao.com",
+    "tag": "翻译"
   }
 ]
