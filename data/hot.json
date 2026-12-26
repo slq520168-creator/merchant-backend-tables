@@ -1,28 +1,18 @@
 [
   {
-    "title": "吐司AI · 在线SD绘画社区",
-    "url": "https://tusi.cn",
+    "title": "通义灵码 · 阿里编程助手",
+    "url": "https://lingma.aliyun.com",
+    "tag": "编程"
+  },
+  {
+    "title": "Flux · 开源真实感绘图",
+    "url": "https://flux.ai",
     "tag": "绘画"
   },
   {
-    "title": "ChatDOC · 文档问答",
-    "url": "https://chatdoc.com",
-    "tag": "办公"
-  },
-  {
-    "title": "海绵音乐 · 网易AI音乐",
-    "url": "https://www.haimian.com",
-    "tag": "音乐"
-  },
-  {
-    "title": "Consensus · 论文结论搜索",
-    "url": "https://consensus.app",
+    "title": "You.com · AI 搜索引擎",
+    "url": "https://you.com",
     "tag": "搜索"
-  },
-  {
-    "title": "Mistral · 欧洲开源对话",
-    "url": "https://chat.mistral.ai",
-    "tag": "对话"
   },
   {
     "title": "Upscayl · 开源图片放大",
@@ -30,23 +20,33 @@
     "tag": "设计"
   },
   {
-    "title": "GitHub Copilot · IDE 代码补全",
-    "url": "https://github.com/features/copilot",
-    "tag": "编程"
+    "title": "Felo · 多语言AI搜索",
+    "url": "https://felo.ai",
+    "tag": "搜索"
   },
   {
-    "title": "即梦 · 字节文生图/视频",
-    "url": "https://jimeng.jianying.com",
+    "title": "Krea · 实时绘图增强",
+    "url": "https://www.krea.ai",
     "tag": "绘画"
   },
   {
-    "title": "讯飞配音 · 中文配音",
-    "url": "https://peiyin.xunfei.cn",
-    "tag": "语音"
+    "title": "Ideogram · 文字渲染出色",
+    "url": "https://ideogram.ai",
+    "tag": "绘画"
   },
   {
-    "title": "GPTs · ChatGPT 自定义GPT",
-    "url": "https://chatgpt.com/gpts",
-    "tag": "智能体"
+    "title": "Lovable · 自然语言做网站",
+    "url": "https://lovable.dev",
+    "tag": "编程"
+  },
+  {
+    "title": "HeyGen · 数字人口播",
+    "url": "https://www.heygen.com",
+    "tag": "视频"
+  },
+  {
+    "title": "Leonardo · 风格化生图",
+    "url": "https://leonardo.ai",
+    "tag": "绘画"
   }
 ]
